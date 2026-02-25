@@ -166,7 +166,7 @@ if ( ! class_exists( 'BSF_AIOSRS_Pro_Setup_Wizard' ) ) :
 						?>
 						<h2 class="wpsp-setup-pro-title"><?php echo esc_html( $brand_adv['sp_plugin_name'] ); ?></h2>
 					<?php } else { ?>
-						<a href="https://wpschema.com/" target="_blank"><img src="<?php echo esc_url( BSF_AIOSRS_PRO_URI . '/admin/assets/images/schema-pro.png' ); ?>" alt="<?php esc_attr_e( 'Schema Pro', 'wp-schema-pro' ); ?>"></a>
+						<h2 class="wpsp-setup-pro-title"><?php esc_html_e( 'Schema Manager', 'wp-schema-pro' ); ?></h2>
 					<?php } ?>
 				</div>
 			<?php
@@ -553,7 +553,7 @@ if ( ! class_exists( 'BSF_AIOSRS_Pro_Setup_Wizard' ) ) :
 						<th id='' class="tooltip-with-image-wrapper">
 							<?php esc_html_e( 'Select Menu for SiteLinks Schema', 'wp-schema-pro' ); ?>
 							<?php
-							$message = '<img class="tooltip-image" src="' . esc_url( BSF_AIOSRS_PRO_URI . '/admin/assets/images/sitelinks.jpg' ) . '" />';
+							$message = __( 'Enable this option to help search engines better understand your site navigation.', 'wp-schema-pro' );
 							BSF_AIOSRS_Pro_Admin::get_tooltip( $message );
 							?>
 						</th>
@@ -572,7 +572,7 @@ if ( ! class_exists( 'BSF_AIOSRS_Pro_Setup_Wizard' ) ) :
 						<th id='' class="tooltip-with-image-wrapper">
 							<?php esc_html_e( 'Enable SiteLinks Search Box', 'wp-schema-pro' ); ?>
 							<?php
-							$message = '<img class="tooltip-image" src="' . esc_url( BSF_AIOSRS_PRO_URI . '/admin/assets/images/sitelink-search.jpg' ) . '" />';
+							$message = __( 'Enable this option to allow search engines to show a search box in results.', 'wp-schema-pro' );
 							BSF_AIOSRS_Pro_Admin::get_tooltip( $message );
 							?>
 						</th>
@@ -588,7 +588,7 @@ if ( ! class_exists( 'BSF_AIOSRS_Pro_Setup_Wizard' ) ) :
 						<th id='' class="tooltip-with-image-wrapper">
 							<?php esc_html_e( 'Enable Breadcrumbs', 'wp-schema-pro' ); ?>
 							<?php
-							$message = '<img class="tooltip-image" src="' . esc_url( BSF_AIOSRS_PRO_URI . '/admin/assets/images/breadcrumbs.jpg' ) . '" />';
+							$message = __( 'Enable this option to display breadcrumb rich results in search engines.', 'wp-schema-pro' );
 							BSF_AIOSRS_Pro_Admin::get_tooltip( $message );
 							?>
 						</th>

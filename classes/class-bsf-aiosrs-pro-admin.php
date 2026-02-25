@@ -45,7 +45,7 @@ if ( ! class_exists( 'BSF_AIOSRS_Pro_Admin' ) ) {
 		 * @since 1.0
 		 * @var array $menu_page_title
 		 */
-		public static $menu_page_title = 'Schema Pro';
+		public static $menu_page_title = 'Schema Manager';
 
 		/**
 		 * Plugin slug
@@ -609,7 +609,7 @@ if ( ! class_exists( 'BSF_AIOSRS_Pro_Admin' ) ) {
 
 			$admin_url    = self::get_page_url( self::$parent_page_slug );
 			$action_links = array(
-				'settings' => '<a href="' . esc_url( $admin_url ) . '" aria-label="' . esc_attr__( 'View Schema Pro settings', 'wp-schema-pro' ) . '">' . esc_html__( 'Settings', 'wp-schema-pro' ) . '</a>',
+				'settings' => '<a href="' . esc_url( $admin_url ) . '" aria-label="' . esc_attr__( 'View Schema Manager settings', 'wp-schema-pro' ) . '">' . esc_html__( 'Settings', 'wp-schema-pro' ) . '</a>',
 			);
 
 			return array_merge( $action_links, $links );
@@ -620,7 +620,7 @@ if ( ! class_exists( 'BSF_AIOSRS_Pro_Admin' ) ) {
 		 */
 		public function init_admin_settings() {
 
-			self::$menu_page_title = apply_filters( 'wp_schema_pro_menu_page_title', __( 'Schema Pro', 'wp-schema-pro' ) );
+			self::$menu_page_title = apply_filters( 'wp_schema_pro_menu_page_title', __( 'Schema Manager', 'wp-schema-pro' ) );
 
 			add_action( 'admin_menu', array( $this, 'aiosrs_admin_menu_register' ) );
 			add_action( 'admin_menu', array( $this, 'add_admin_menu_rename' ), 9999 );
@@ -848,9 +848,7 @@ if ( ! class_exists( 'BSF_AIOSRS_Pro_Admin' ) ) {
 					<?php if ( '' !== $sp_plugin_sname ) { ?>
 						<h2 class="wpsp-pro-title"> <?php echo esc_html( self::$menu_page_title ); ?></h2>
 					<?php } else { ?>
-					<span class="wpsp-pro-logo">
-						<img src="<?php echo esc_url( BSF_AIOSRS_PRO_URI . '/admin/assets/images/schema-pro.png' ); ?>" alt="<?php esc_html_e( 'Schema Pro', 'wp-schema-pro' ); ?>" ></span>
-				<h2 class="wpsp-pro-title"> <span class="schema-version"><?php echo esc_html( BSF_AIOSRS_PRO_VER ); ?></span></h2>
+					<h2 class="wpsp-pro-title"><?php esc_html_e( 'Schema Manager', 'wp-schema-pro' ); ?> <span class="schema-version"><?php echo esc_html( BSF_AIOSRS_PRO_VER ); ?></span></h2>
 			<?php } ?>
 			</div>
 			<div class="nav-tab-wrapper">

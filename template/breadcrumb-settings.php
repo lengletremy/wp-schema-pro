@@ -56,7 +56,7 @@ $setting_url = self::get_page_url( 'breadcrumb-settings' );
 									<th class="tooltip-with-image-wrapper" scope="row">
 										<?php esc_html_e( 'Enable Breadcrumbs', 'wp-schema-pro' ); ?>
 										<?php
-											$message = '<img class="tooltip-image" src="' . esc_url( BSF_AIOSRS_PRO_URI . '/admin/assets/images/breadcrumbs.jpg' ) . '" />';
+											$message = __( 'Enable this option to display breadcrumb rich results in search engines.', 'wp-schema-pro' );
 											BSF_AIOSRS_Pro_Admin::get_tooltip( $message );
 										?>
 									</th>

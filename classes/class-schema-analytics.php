@@ -43,19 +43,19 @@ if ( ! class_exists( 'SCHEMA_Analytics' ) ) {
 			$bsf_analytics->set_entity(
 				array(
 					'schema_pro' => array(
-						'product_name'        => 'Schema Pro',
+						'product_name'        => 'Schema Manager',
 						'path'                => BSF_AIOSRS_PRO_DIR . 'admin/bsf-analytics',
-						'author'              => 'Schema Pro',
+						'author'              => 'LENGLET Rémy',
 						'time_to_display'     => '+24 hours',
 						'deactivation_survey' => array(
 							array(
 								'id'                => 'deactivation-survey-wp-schema-pro', // 'deactivation-survey-<your-plugin-slug>'
-								'popup_logo'        => BSF_AIOSRS_PRO_URI . 'admin/assets/images/schema-pro60x60.png',
+								'popup_logo'        => '',
 								'plugin_slug'       => 'wp-schema-pro', // <your-plugin-slug>
 								'plugin_version'    => BSF_AIOSRS_PRO_VER,
 								'popup_title'       => 'Quick Feedback',
 								'support_url'       => 'https://wpschema.com/contact/',
-								'popup_description' => 'If you have a moment, please share why you are deactivating Schema Pro:',
+								'popup_description' => 'If you have a moment, please share why you are deactivating Schema Manager:',
 								'show_on_screens'   => array( 'plugins' ),
 							),
 						),

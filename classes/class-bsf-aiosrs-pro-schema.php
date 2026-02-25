@@ -455,9 +455,9 @@ if ( ! class_exists( 'BSF_AIOSRS_Pro_Schema' ) ) {
 					'schema-react-app',
 					'schemaSettingsData',
 					array(
-						'logo_url'                  => BSF_AIOSRS_PRO_URI . 'admin/assets/images/logo.svg',
-						'welcome_banner'            => BSF_AIOSRS_PRO_URI . 'admin/assets/images/welcome_banner.png',
-						'create_banner'             => BSF_AIOSRS_PRO_URI . 'admin/assets/images/create_banner.png',
+						'logo_url'                  => '',
+						'welcome_banner'            => '',
+						'create_banner'             => '',
 						'ajax_url'                  => admin_url( 'admin-ajax.php' ),
 						'ajax_nonce'                => wp_create_nonce( 'wpsp-setup-nonce' ),
 						'wpsp_schema_type_url'      => admin_url( 'index.php?page=aiosrs-pro-setup' ),
@@ -6538,11 +6538,11 @@ if ( ! class_exists( 'BSF_AIOSRS_Pro_Schema' ) ) {
 						'show_on_screens'  => array( 'settings_page_aiosrs_pro_admin_menu_page' ),
 						'message'          => array(
 							// Step 1 i.e rating input.
-							'logo'                  => esc_url( BSF_AIOSRS_PRO_URI . '/admin/assets/images/schema-pro60x60.png' ),
-							'plugin_name'           => __( 'Schema Pro', 'wp-schema-pro' ),
-							'nps_rating_message'    => __( 'How likely are you to recommend Schema Pro to your friends or colleagues?', 'wp-schema-pro' ),
+							'logo'                  => '',
+							'plugin_name'           => __( 'Schema Manager', 'wp-schema-pro' ),
+							'nps_rating_message'    => __( 'How likely are you to recommend Schema Manager to your friends or colleagues?', 'wp-schema-pro' ),
 							// Step 2A i.e. positive.
-							'feedback_content'      => __( 'Could you please do us a favor and give us a 5-star rating on Trustpilot? It would help others choose Schema Pro with confidence. Thank you!', 'wp-schema-pro' ),
+							'feedback_content'      => __( 'Could you please do us a favor and give us a 5-star rating on Trustpilot? It would help others choose Schema Manager with confidence. Thank you!', 'wp-schema-pro' ),
 							'plugin_rating_link'    => esc_url( 'https://www.trustpilot.com/review/wpschema.com' ),
 							// Step 2B i.e. negative.
 							'plugin_rating_title'   => __( 'Thank you for your feedback', 'wp-schema-pro' ),

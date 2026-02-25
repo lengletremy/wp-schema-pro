@@ -45,11 +45,11 @@ $setting_url = self::get_page_url( 'branding-settings' );
 							<table class="form-table schema-branding">
 								<tr>
 									<th><?php esc_html_e( 'Plugin Name', 'wp-schema-pro' ); ?></th>
-									<td><input type="text" name="wp-schema-pro-branding-settings[sp_plugin_name]" placeholder="Schema Pro" value="<?php echo esc_attr( $sp_names ); ?>" class="regular-text sp_plugin_name" /></td>
+									<td><input type="text" name="wp-schema-pro-branding-settings[sp_plugin_name]" placeholder="Schema Manager" value="<?php echo esc_attr( $sp_names ); ?>" class="regular-text sp_plugin_name" /></td>
 								</tr>
 								<tr>
 									<th><?php esc_html_e( 'Plugin Short Name', 'wp-schema-pro' ); ?></th>
-									<td><input type="text" name="wp-schema-pro-branding-settings[sp_plugin_sname]" placeholder="Schema Pro" value="<?php echo esc_attr( $sp_snames ); ?>" class="regular-text sp_plugin_sname" /></td>
+									<td><input type="text" name="wp-schema-pro-branding-settings[sp_plugin_sname]" placeholder="Schema Manager" value="<?php echo esc_attr( $sp_snames ); ?>" class="regular-text sp_plugin_sname" /></td>
 								</tr>
 								<tr>
 									<th><?php esc_html_e( 'Plugin Description', 'wp-schema-pro' ); ?></th>
@@ -57,7 +57,7 @@ $setting_url = self::get_page_url( 'branding-settings' );
 								</tr>
 								<tr>
 									<th><?php esc_html_e( 'Author / Agency Name', 'wp-schema-pro' ); ?></th>
-									<td><input type="text" name="wp-schema-pro-branding-settings[sp_plugin_author_name]" placeholder="Brainstorm Force" value="<?php echo esc_attr( $sp_author_name ); ?>" class="regular-text sp_plugin_author_name" /></td>
+									<td><input type="text" name="wp-schema-pro-branding-settings[sp_plugin_author_name]" placeholder="LENGLET Rémy" value="<?php echo esc_attr( $sp_author_name ); ?>" class="regular-text sp_plugin_author_name" /></td>
 								</tr>
 								<tr>
 									<th><?php esc_html_e( 'Author / Agency URL', 'wp-schema-pro' ); ?></th>

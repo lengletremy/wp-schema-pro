@@ -133,7 +133,7 @@ if ( ! class_exists( 'BSF_AIOSRS_Pro_Schema_Wizard' ) ) :
 						?>
 							<h2 class="wpsp-setup-pro-title"><?php echo esc_html( $brand_adv['sp_plugin_name'] ); ?></h2>
 					<?php } else { ?>
-						<a href="<?php echo esc_url( BSF_AIOSRS_PRO_WEBSITE_URL ); ?>" target="_blank"><img src="<?php echo esc_url( BSF_AIOSRS_PRO_URI . '/admin/assets/images/schema-pro.png' ); ?>" alt="<?php esc_attr_e( 'Schema Pro', 'wp-schema-pro' ); ?>" ></a>
+						<h2 class="wpsp-setup-pro-title"><?php esc_html_e( 'Schema Manager', 'wp-schema-pro' ); ?></h2>
 					<?php } ?>
 				</div>
 			<?php

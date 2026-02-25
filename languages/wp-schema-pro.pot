@@ -6378,7 +6378,7 @@ msgid ""
 msgstr ""
 
 #. Plugin URI of the plugin/theme
-msgid "https://wpschema.com"
+msgid "https://example.com"
 msgstr ""
 
 #. Description of the plugin/theme

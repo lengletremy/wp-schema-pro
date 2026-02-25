@@ -24,8 +24,8 @@ msgstr "Schema Pro"
 
 #. Plugin URI of the plugin
 #: wp-schema-pro.php
-msgid "https://wpschema.com"
-msgstr "https://wpschema.com"
+msgid "https://example.com"
+msgstr "https://example.com"
 
 #. Description of the plugin
 #: wp-schema-pro.php

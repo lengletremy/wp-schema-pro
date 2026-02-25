@@ -49,7 +49,7 @@ $current_section = isset( $_GET['section'] ) ? sanitize_text_field( $_GET['secti
 											$message = __( 'This allows you to test schema on page/post directly from the toolbar with a click. Enable the option to display the “Test Schema” link in the toolbar.', 'wp-schema-pro' );
 										} else {
 												$message  = __( 'This allows you to test schema on page/post directly from the toolbar with a click. Enable the option to display the “Test Schema” link in the toolbar.', 'wp-schema-pro' );
-												$message .= ' <a href="https://wpschema.com/docs/how-to-test-schema-snippet/" target="_blank" rel="noopener">' . __( 'Learn more.', 'wp-schema-pro' ) . '</a>';
+												$message .= ' <a href="https://example.com/docs/how-to-test-schema-snippet/" target="_blank" rel="noopener">' . __( 'Learn more.', 'wp-schema-pro' ) . '</a>';
 										}
 
 											self::get_tooltip( $message );
@@ -80,7 +80,7 @@ $current_section = isset( $_GET['section'] ) ? sanitize_text_field( $_GET['secti
 											$message = __( 'Decide where you wish to see the Schema Pro menu on your WordPress dashboard.', 'wp-schema-pro' );
 										} else {
 											$message  = __( 'Decide where you wish to see the Schema Pro menu on your WordPress dashboard.', 'wp-schema-pro' );
-											$message .= ' <a href="https://wpschema.com/docs/advanced-settings-schema-pro/?utm_source=wp-dashboard&utm_medium=schema-pro-tooltips#admin-menu" target="_blank" rel="noopener">' . __( 'Learn more.', 'wp-schema-pro' ) . '</a>';
+											$message .= ' <a href="https://example.com/docs/advanced-settings-schema-pro/?utm_source=wp-dashboard&utm_medium=schema-pro-tooltips#admin-menu" target="_blank" rel="noopener">' . __( 'Learn more.', 'wp-schema-pro' ) . '</a>';
 										}
 											self::get_tooltip( $message );
 										?>
@@ -95,7 +95,7 @@ $current_section = isset( $_GET['section'] ) ? sanitize_text_field( $_GET['secti
 											$message = __( 'Select where you wish to add the schema code.', 'wp-schema-pro' );
 										} else {
 											$message  = __( 'Select where you wish to add the schema code.', 'wp-schema-pro' );
-											$message .= ' <a href="https://wpschema.com/docs/advanced-settings-schema-pro/?utm_source=wp-dashboard&utm_medium=schema-pro-tooltips#schema-location" target="_blank" rel="noopener">' . __( 'Learn more.', 'wp-schema-pro' ) . '</a>';
+											$message .= ' <a href="https://example.com/docs/advanced-settings-schema-pro/?utm_source=wp-dashboard&utm_medium=schema-pro-tooltips#schema-location" target="_blank" rel="noopener">' . __( 'Learn more.', 'wp-schema-pro' ) . '</a>';
 										}
 											self::get_tooltip( $message );
 										?>
@@ -142,7 +142,7 @@ $current_section = isset( $_GET['section'] ) ? sanitize_text_field( $_GET['secti
 								$message = __( 'If schema on posts/pages have empty required(*) fields, it may render invalid schema. Enable this option to skip rendering these ‘invalid’ schema.', 'wp-schema-pro' );
 							} else {
 								$message  = __( 'If schema on posts/pages have empty required(*) fields, it may render invalid schema. Enable this option to skip rendering these ‘invalid’ schema.', 'wp-schema-pro' );
-								$message .= ' <a href="https://wpschema.com/docs/skip-rendering-invalid-schema/" target="_blank" rel="noopener">' . __( 'Learn more.', 'wp-schema-pro' ) . '</a>';
+								$message .= ' <a href="https://example.com/docs/skip-rendering-invalid-schema/" target="_blank" rel="noopener">' . __( 'Learn more.', 'wp-schema-pro' ) . '</a>';
 							}
 							self::get_tooltip( $message );
 							?>
@@ -189,7 +189,7 @@ $current_section = isset( $_GET['section'] ) ? sanitize_text_field( $_GET['secti
 													$message = __( 'Check this box if you would like Schema to completely remove all of its data when uninstalling via Plugins > Deactivate > Delete.', 'wp-schema-pro' );
 												} else {
 													$message  = __( 'Check this box if you would like Schema to completely remove all of its data when uninstalling via Plugins > Deactivate > Delete.', 'wp-schema-pro' );
-													$message .= ' <a href="https://wpschema.com/docs/delete-schema-data/" target="_blank" rel="noopener">' . __( 'Learn more.', 'wp-schema-pro' ) . '</a>';
+													$message .= ' <a href="https://example.com/docs/delete-schema-data/" target="_blank" rel="noopener">' . __( 'Learn more.', 'wp-schema-pro' ) . '</a>';
 												}
 													BSF_AIOSRS_Pro_Admin::get_tooltip( $message );
 												?>
@@ -259,7 +259,7 @@ $current_section = isset( $_GET['section'] ) ? sanitize_text_field( $_GET['secti
 							} else {
 								esc_html_e( 'Having issues with your schema? Try regenerating the code on all your posts/pages. ', 'wp-schema-pro' );
 								echo sprintf(
-									wp_kses_post( '<a href="https://wpschema.com/docs/regenerate-schema/" target="_blank">Learn More</a>', 'wp-schema-pro' )
+									wp_kses_post( '<a href="https://example.com/docs/regenerate-schema/" target="_blank">Learn More</a>', 'wp-schema-pro' )
 								);
 							}
 							?>
@@ -289,7 +289,7 @@ $current_section = isset( $_GET['section'] ) ? sanitize_text_field( $_GET['secti
 								esc_html_e( 'Not sure how something works? Take a peek at the knowledge base and learn.', 'wp-schema-pro' );
 								?>
 								</p>
-								<a href="https://wpschema.com/docs/" target="_blank" class="button button-large button-primary"><?php esc_html_e( 'Visit Knowledge Base', 'wp-schema-pro' ); ?></a>
+								<a href="https://example.com/docs/" target="_blank" class="button button-large button-primary"><?php esc_html_e( 'Visit Knowledge Base', 'wp-schema-pro' ); ?></a>
 							</div>
 						</div>
 					</div>

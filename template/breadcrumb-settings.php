@@ -36,7 +36,7 @@ $setting_url = self::get_page_url( 'breadcrumb-settings' );
 									'wp-schema-pro'
 								);
 								echo sprintf(
-									wp_kses_post( '<a href="https://wpschema.com/docs/how-to-implement-breadcrumbs-with-schema-pro/" target="_blank">Learn more</a>', 'wp-schema-pro' )
+									wp_kses_post( '<a href="https://example.com/docs/how-to-implement-breadcrumbs-with-schema-pro/" target="_blank">Learn more</a>', 'wp-schema-pro' )
 								);
 							}
 							?>
@@ -56,7 +56,7 @@ $setting_url = self::get_page_url( 'breadcrumb-settings' );
 									<th class="tooltip-with-image-wrapper" scope="row">
 										<?php esc_html_e( 'Enable Breadcrumbs', 'wp-schema-pro' ); ?>
 										<?php
-											$message = '<img class="tooltip-image" src="' . esc_url( BSF_AIOSRS_PRO_URI . '/admin/assets/images/breadcrumbs.jpg' ) . '" />';
+											$message = __( 'Enable this option to display breadcrumb rich results in search engines.', 'wp-schema-pro' );
 											BSF_AIOSRS_Pro_Admin::get_tooltip( $message );
 										?>
 									</th>
@@ -157,7 +157,7 @@ $setting_url = self::get_page_url( 'breadcrumb-settings' );
 							} else {
 								esc_html_e( 'Having issues with your schema? Try regenerating the code on all your posts/pages. ', 'wp-schema-pro' );
 								echo sprintf(
-									wp_kses_post( '<a href="https://wpschema.com/docs/regenerate-schema/" target="_blank">Learn More</a>', 'wp-schema-pro' )
+									wp_kses_post( '<a href="https://example.com/docs/regenerate-schema/" target="_blank">Learn More</a>', 'wp-schema-pro' )
 								);
 							}
 							?>
@@ -187,7 +187,7 @@ $setting_url = self::get_page_url( 'breadcrumb-settings' );
 								esc_html_e( 'Not sure how something works? Take a peek at the knowledge base and learn.', 'wp-schema-pro' );
 								?>
 								</p>
-								<a href="https://wpschema.com/docs/" target="_blank" class="button button-large button-primary"><?php esc_html_e( 'Visit Knowledge Base', 'wp-schema-pro' ); ?></a>
+								<a href="https://example.com/docs/" target="_blank" class="button button-large button-primary"><?php esc_html_e( 'Visit Knowledge Base', 'wp-schema-pro' ); ?></a>
 							</div>
 						</div>
 					</div>

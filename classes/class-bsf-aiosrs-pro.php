@@ -55,7 +55,7 @@ if ( ! class_exists( 'BSF_AIOSRS_Pro' ) ) {
 			// Only display the notice on the settings page of the Schema Pro
 			if ( 'settings_page_aiosrs_pro_admin_menu_page' === $screen->id ) {
 				echo '<div class="wp-schema-pro-how-to-deprecated-notice notice notice-warning is-dismissible">';
-				echo '<p>' . esc_html__( 'Please be advised that the HowTo schema is now deprecated according to the latest Google guidelines ', 'wp-schema-pro' ) . '<a href="https://wpschema.com/docs/how-to-schema/" target="_blank">' . esc_html__( 'Take a look here.', 'wp-schema-pro' ) . '</a></p>';
+				echo '<p>' . esc_html__( 'Please be advised that the HowTo schema is now deprecated according to the latest Google guidelines ', 'wp-schema-pro' ) . '<a href="https://example.com/docs/how-to-schema/" target="_blank">' . esc_html__( 'Take a look here.', 'wp-schema-pro' ) . '</a></p>';
 				echo '</div>';
 			}
 		}

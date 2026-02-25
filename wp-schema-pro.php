@@ -1,10 +1,10 @@
 <?php
 /**
- * Plugin Name: Schema Pro
- * Plugin URI: https://wpschema.com
- * Author: Brainstorm Force
- * Author URI: https://www.brainstormforce.com
- * Description: Schema Pro is the go-to plugin to adding Schema Markup on your website with ease. Enables you to display rich snippets on search engines and improve your overall page SEO.
+ * Plugin Name: Schema Manager
+ * Plugin URI: https://example.com
+ * Author: LENGLET Rémy
+ * Author URI: https://example.com
+ * Description: Schema Manager helps you add Schema Markup on your website with ease. Enables you to display rich snippets on search engines and improve your overall page SEO.
  * Version: 2.10.7
  * Text Domain: wp-schema-pro
  * License: GPL2
@@ -78,7 +78,7 @@ define( 'BSF_AIOSRS_PRO_DIR', plugin_dir_path( BSF_AIOSRS_PRO_FILE ) );
 define( 'BSF_AIOSRS_PRO_URI', plugins_url( '/', BSF_AIOSRS_PRO_FILE ) );
 define( 'BSF_AIOSRS_PRO_VER', '2.10.7' );
 define( 'BSF_AIOSRS_PRO_CACHE_KEY', 'wp_schema_pro_optimized_structured_data' );
-define( 'BSF_AIOSRS_PRO_WEBSITE_URL', 'https://wpschema.com/' );
+define( 'BSF_AIOSRS_PRO_WEBSITE_URL', 'https://example.com/' );
 
 /**
  * Initial file.
@@ -129,4 +129,3 @@ function wpsp_fail_wp_version_notice() {
 	$html_message = sprintf( '<div class="error">%s</div>', wpautop( $message ) );
 	echo wp_kses_post( $html_message );
 }
-

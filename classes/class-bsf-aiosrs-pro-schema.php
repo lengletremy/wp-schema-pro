@@ -455,9 +455,9 @@ if ( ! class_exists( 'BSF_AIOSRS_Pro_Schema' ) ) {
 					'schema-react-app',
 					'schemaSettingsData',
 					array(
-						'logo_url'                  => BSF_AIOSRS_PRO_URI . 'admin/assets/images/logo.svg',
-						'welcome_banner'            => BSF_AIOSRS_PRO_URI . 'admin/assets/images/welcome_banner.png',
-						'create_banner'             => BSF_AIOSRS_PRO_URI . 'admin/assets/images/create_banner.png',
+						'logo_url'                  => '',
+						'welcome_banner'            => '',
+						'create_banner'             => '',
 						'ajax_url'                  => admin_url( 'admin-ajax.php' ),
 						'ajax_nonce'                => wp_create_nonce( 'wpsp-setup-nonce' ),
 						'wpsp_schema_type_url'      => admin_url( 'index.php?page=aiosrs-pro-setup' ),
@@ -845,7 +845,7 @@ if ( ! class_exists( 'BSF_AIOSRS_Pro_Schema' ) ) {
 						'key'            => 'article',
 						'icon'           => 'dashicons dashicons-media-default',
 						'label'          => __( 'Article', 'wp-schema-pro' ),
-						'guideline-link' => empty( $doc_link ) ? 'https://wpschema.com/docs/add-schema-markup-for-articles-on-the-website/' : 'https://developers.google.com/search/docs/data-types/articles',
+						'guideline-link' => empty( $doc_link ) ? 'https://example.com/docs/add-schema-markup-for-articles-on-the-website/' : 'https://developers.google.com/search/docs/data-types/articles',
 						'path'           => BSF_AIOSRS_PRO_DIR . 'classes/schema/',
 						'subkeys'        => array(
 							'schema-type'      => array(
@@ -925,7 +925,7 @@ if ( ! class_exists( 'BSF_AIOSRS_Pro_Schema' ) ) {
 						'key'            => 'book',
 						'icon'           => 'dashicons dashicons-book',
 						'label'          => __( 'Book', 'wp-schema-pro' ),
-						'guideline-link' => empty( $doc_link ) ? 'https://wpschema.com/docs/schema-markup-for-a-book-page/' : 'https://developers.google.com/search/docs/data-types/books',
+						'guideline-link' => empty( $doc_link ) ? 'https://example.com/docs/schema-markup-for-a-book-page/' : 'https://developers.google.com/search/docs/data-types/books',
 						'path'           => BSF_AIOSRS_PRO_DIR . 'classes/schema/',
 						'subkeys'        => array(
 							'name'         => array(
@@ -1036,7 +1036,7 @@ if ( ! class_exists( 'BSF_AIOSRS_Pro_Schema' ) ) {
 						'key'            => 'course',
 						'icon'           => 'dashicons dashicons-media-default',
 						'label'          => __( 'Course', 'wp-schema-pro' ),
-						'guideline-link' => empty( $doc_link ) ? 'https://wpschema.com/docs/add-a-schema-markup-for-a-course-page/' : 'https://developers.google.com/search/docs/data-types/courses',
+						'guideline-link' => empty( $doc_link ) ? 'https://example.com/docs/add-a-schema-markup-for-a-course-page/' : 'https://developers.google.com/search/docs/data-types/courses',
 						'path'           => BSF_AIOSRS_PRO_DIR . 'classes/schema/',
 						'subkeys'        => array(
 							'name'             => array(
@@ -1293,7 +1293,7 @@ if ( ! class_exists( 'BSF_AIOSRS_Pro_Schema' ) ) {
 						'key'            => 'event',
 						'icon'           => 'dashicons dashicons-tickets-alt',
 						'label'          => __( 'Event', 'wp-schema-pro' ),
-						'guideline-link' => empty( $doc_link ) ? 'https://wpschema.com/docs/add-schema-markup-on-event-page/' : 'https://developers.google.com/search/docs/data-types/events',
+						'guideline-link' => empty( $doc_link ) ? 'https://example.com/docs/add-schema-markup-on-event-page/' : 'https://developers.google.com/search/docs/data-types/events',
 						'path'           => BSF_AIOSRS_PRO_DIR . 'classes/schema/',
 						'subkeys'        => array(
 							'schema-type'           => array(
@@ -1494,7 +1494,7 @@ if ( ! class_exists( 'BSF_AIOSRS_Pro_Schema' ) ) {
 						'key'            => 'job-posting',
 						'icon'           => 'dashicons dashicons-businessman',
 						'label'          => __( 'Job Posting', 'wp-schema-pro' ),
-						'guideline-link' => empty( $doc_link ) ? 'https://wpschema.com/docs/add-a-schema-markup-for-a-job-posting-page/' : 'https://developers.google.com/search/docs/data-types/job-postings',
+						'guideline-link' => empty( $doc_link ) ? 'https://example.com/docs/add-a-schema-markup-for-a-job-posting-page/' : 'https://developers.google.com/search/docs/data-types/job-postings',
 						'path'           => BSF_AIOSRS_PRO_DIR . 'classes/schema/',
 						'subkeys'        => array(
 							'title'                   => array(
@@ -1666,7 +1666,7 @@ if ( ! class_exists( 'BSF_AIOSRS_Pro_Schema' ) ) {
 						'key'            => 'local-business',
 						'icon'           => 'dashicons dashicons-admin-site',
 						'label'          => __( 'Local Business', 'wp-schema-pro' ),
-						'guideline-link' => empty( $doc_link ) ? 'https://wpschema.com/docs/add-schema-markup-for-a-local-business-page/' : 'https://developers.google.com/search/docs/data-types/local-businesses',
+						'guideline-link' => empty( $doc_link ) ? 'https://example.com/docs/add-schema-markup-for-a-local-business-page/' : 'https://developers.google.com/search/docs/data-types/local-businesses',
 						'path'           => BSF_AIOSRS_PRO_DIR . 'classes/schema/',
 						'subkeys'        => array(
 							'name'                => array(
@@ -1829,7 +1829,7 @@ if ( ! class_exists( 'BSF_AIOSRS_Pro_Schema' ) ) {
 						'key'            => 'review',
 						'icon'           => 'dashicons dashicons-admin-comments',
 						'label'          => __( 'Review', 'wp-schema-pro' ),
-						'guideline-link' => empty( $doc_link ) ? 'https://wpschema.com/docs/add-a-schema-markup-for-a-review-page/' : 'https://developers.google.com/search/docs/data-types/reviews',
+						'guideline-link' => empty( $doc_link ) ? 'https://example.com/docs/add-a-schema-markup-for-a-review-page/' : 'https://developers.google.com/search/docs/data-types/reviews',
 						'path'           => BSF_AIOSRS_PRO_DIR . 'classes/schema/',
 						'subkeys'        => array(
 							'schema-type'    => array(
@@ -1914,7 +1914,7 @@ if ( ! class_exists( 'BSF_AIOSRS_Pro_Schema' ) ) {
 						'key'            => 'person',
 						'icon'           => 'dashicons dashicons-admin-users',
 						'label'          => __( 'Person', 'wp-schema-pro' ),
-						'guideline-link' => empty( $doc_link ) ? 'https://wpschema.com/docs/add-schema-markup-for-a-person/' : 'https://schema.org/Person',
+						'guideline-link' => empty( $doc_link ) ? 'https://example.com/docs/add-schema-markup-for-a-person/' : 'https://schema.org/Person',
 						'path'           => BSF_AIOSRS_PRO_DIR . 'classes/schema/',
 						'subkeys'        => array(
 
@@ -2022,7 +2022,7 @@ if ( ! class_exists( 'BSF_AIOSRS_Pro_Schema' ) ) {
 						'key'            => 'product',
 						'icon'           => 'dashicons dashicons-cart',
 						'label'          => __( 'Product', 'wp-schema-pro' ),
-						'guideline-link' => empty( $doc_link ) ? 'https://wpschema.com/docs/add-a-schema-markup-for-a-product-page/' : 'https://developers.google.com/search/docs/data-types/products',
+						'guideline-link' => empty( $doc_link ) ? 'https://example.com/docs/add-a-schema-markup-for-a-product-page/' : 'https://developers.google.com/search/docs/data-types/products',
 						'path'           => BSF_AIOSRS_PRO_DIR . 'classes/schema/',
 						'subkeys'        => array(
 							'name'                   => array(
@@ -2319,7 +2319,7 @@ if ( ! class_exists( 'BSF_AIOSRS_Pro_Schema' ) ) {
 						'key'            => 'recipe',
 						'icon'           => 'dashicons dashicons-carrot',
 						'label'          => __( 'Recipe', 'wp-schema-pro' ),
-						'guideline-link' => empty( $doc_link ) ? 'https://wpschema.com/docs/add-schema-markup-for-a-recipe-page/' : 'https://developers.google.com/search/docs/data-types/recipes',
+						'guideline-link' => empty( $doc_link ) ? 'https://example.com/docs/add-schema-markup-for-a-recipe-page/' : 'https://developers.google.com/search/docs/data-types/recipes',
 						'path'           => BSF_AIOSRS_PRO_DIR . 'classes/schema/',
 						'subkeys'        => array(
 							'name'                => array(
@@ -2499,7 +2499,7 @@ if ( ! class_exists( 'BSF_AIOSRS_Pro_Schema' ) ) {
 						'key'            => 'service',
 						'icon'           => 'dashicons dashicons-admin-generic',
 						'label'          => __( 'Service', 'wp-schema-pro' ),
-						'guideline-link' => empty( $doc_link ) ? 'https://wpschema.com/docs/add-schema-markup-to-service-page/' : 'https://schema.org/Service',
+						'guideline-link' => empty( $doc_link ) ? 'https://example.com/docs/add-schema-markup-to-service-page/' : 'https://schema.org/Service',
 						'path'           => BSF_AIOSRS_PRO_DIR . 'classes/schema/',
 						'subkeys'        => array(
 							'name'              => array(
@@ -2587,7 +2587,7 @@ if ( ! class_exists( 'BSF_AIOSRS_Pro_Schema' ) ) {
 						'key'            => 'software-application',
 						'icon'           => 'dashicons dashicons-dashboard',
 						'label'          => __( 'Software Application', 'wp-schema-pro' ),
-						'guideline-link' => empty( $doc_link ) ? 'https://wpschema.com/docs/add-schema-markup-for-software-application-page/' : 'https://developers.google.com/search/docs/data-types/software-apps',
+						'guideline-link' => empty( $doc_link ) ? 'https://example.com/docs/add-schema-markup-for-software-application-page/' : 'https://developers.google.com/search/docs/data-types/software-apps',
 						'path'           => BSF_AIOSRS_PRO_DIR . 'classes/schema/',
 						'subkeys'        => array(
 							'name'             => array(
@@ -2648,7 +2648,7 @@ if ( ! class_exists( 'BSF_AIOSRS_Pro_Schema' ) ) {
 						'key'            => 'video-object',
 						'icon'           => 'dashicons dashicons-video-alt3',
 						'label'          => __( 'Video Object', 'wp-schema-pro' ),
-						'guideline-link' => empty( $doc_link ) ? 'https://wpschema.com/docs/how-to-add-a-schema-markup-for-a-video-object/' : 'https://developers.google.com/search/docs/data-types/videos',
+						'guideline-link' => empty( $doc_link ) ? 'https://example.com/docs/how-to-add-a-schema-markup-for-a-video-object/' : 'https://developers.google.com/search/docs/data-types/videos',
 						'path'           => BSF_AIOSRS_PRO_DIR . 'classes/schema/',
 						'subkeys'        => array(
 							'name'                       => array(
@@ -2812,7 +2812,7 @@ if ( ! class_exists( 'BSF_AIOSRS_Pro_Schema' ) ) {
 						'key'            => 'how-to',
 						'icon'           => 'dashicons dashicons-list-view',
 						'label'          => __( 'How-to', 'wp-schema-pro' ),
-						'guideline-link' => empty( $doc_link ) ? 'https://wpschema.com/docs/add-how-to-schema/' : 'https://schema.org/HowTo',
+						'guideline-link' => empty( $doc_link ) ? 'https://example.com/docs/add-how-to-schema/' : 'https://schema.org/HowTo',
 						'path'           => BSF_AIOSRS_PRO_DIR . 'classes/schema/',
 						'subkeys'        => array(
 							'name'        => array(
@@ -2897,7 +2897,7 @@ if ( ! class_exists( 'BSF_AIOSRS_Pro_Schema' ) ) {
 						'key'            => 'custom-markup',
 						'icon'           => 'dashicons dashicons-edit-page',
 						'label'          => __( 'Custom Markup', 'wp-schema-pro' ),
-						'guideline-link' => 'https://wpschema.com/docs/add-custom-schema-markup/',
+						'guideline-link' => 'https://example.com/docs/add-custom-schema-markup/',
 						'path'           => BSF_AIOSRS_PRO_DIR . 'classes/schema/',
 						'subkeys'        => array(
 							'custom-markup' => array(
@@ -2919,7 +2919,7 @@ if ( ! class_exists( 'BSF_AIOSRS_Pro_Schema' ) ) {
 						'icon'           => 'dashicons dashicons-format-image',
 						'label'          => __( 'Image License', 'wp-schema-pro' ),
 
-						'guideline-link' => empty( $doc_link ) ? 'https://wpschema.com/docs/add-image-license-schema/' : 'https://developers.google.com/search/docs/advanced/structured-data/image-license-metadata',
+						'guideline-link' => empty( $doc_link ) ? 'https://example.com/docs/add-image-license-schema/' : 'https://developers.google.com/search/docs/advanced/structured-data/image-license-metadata',
 						'path'           => BSF_AIOSRS_PRO_DIR . 'classes/schema/',
 						'subkeys'        => array(
 							'image-license' => array(
@@ -2977,7 +2977,7 @@ if ( ! class_exists( 'BSF_AIOSRS_Pro_Schema' ) ) {
 						'key'            => 'vehicle-listing',
 						'icon'           => 'dashicons dashicons-car',
 						'label'          => __( 'Vehicle Listing', 'wp-schema-pro' ),
-						'guideline-link' => empty( $doc_link ) ? 'https://wpschema.com/docs/schema-markup-for-a-vehicle-listing-page/' : 'https://developers.google.com/search/docs/appearance/structured-data/vehicle-listing',
+						'guideline-link' => empty( $doc_link ) ? 'https://example.com/docs/schema-markup-for-a-vehicle-listing-page/' : 'https://developers.google.com/search/docs/appearance/structured-data/vehicle-listing',
 						'path'           => BSF_AIOSRS_PRO_DIR . 'classes/schema/',
 						'subkeys'        => array(
 							'name'                  => array(
@@ -3100,7 +3100,7 @@ if ( ! class_exists( 'BSF_AIOSRS_Pro_Schema' ) ) {
 						'icon'           => 'dashicons dashicons-microphone',
 						'label'          => __( 'Podcast Listing', 'wp-schema-pro' ),
 						'guideline-link' => empty( $doc_link )
-							? 'https://wpschema.com/docs/schema-markup-for-a-podcast-listing-page/'
+							? 'https://example.com/docs/schema-markup-for-a-podcast-listing-page/'
 							: '',
 						'path'           => BSF_AIOSRS_PRO_DIR . 'classes/schema/',
 						'subkeys'        => array(
@@ -3209,7 +3209,7 @@ if ( ! class_exists( 'BSF_AIOSRS_Pro_Schema' ) ) {
 						'key'            => 'movie-carousel',
 						'icon'           => 'dashicons dashicons-video-alt',
 						'label'          => __( 'Movie Carousel', 'wp-schema-pro' ),
-						'guideline-link' => empty( $doc_link ) ? 'https://wpschema.com/docs/schema-markup-for-a-movie-carousel-page/' : '',
+						'guideline-link' => empty( $doc_link ) ? 'https://example.com/docs/schema-markup-for-a-movie-carousel-page/' : '',
 						'path'           => BSF_AIOSRS_PRO_DIR . 'classes/schema/',
 						'subkeys'        => array(
 							'movies' => array(
@@ -4257,7 +4257,7 @@ if ( ! class_exists( 'BSF_AIOSRS_Pro_Schema' ) ) {
 						'key'            => 'vehicle-listing',
 						'icon'           => 'dashicons dashicons-car',
 						'label'          => __( 'Vehicle Listing', 'wp-schema-pro' ),
-						'guideline-link' => empty( $doc_link ) ? 'https://wpschema.com/docs/schema-markup-for-a-vehicle-listing-page/' : 'https://developers.google.com/search/docs/appearance/structured-data/vehicle-listing',
+						'guideline-link' => empty( $doc_link ) ? 'https://example.com/docs/schema-markup-for-a-vehicle-listing-page/' : 'https://developers.google.com/search/docs/appearance/structured-data/vehicle-listing',
 						'path'           => BSF_AIOSRS_PRO_DIR . 'classes/schema/',
 						'subkeys'        => array(
 							'name'                  => array(
@@ -4380,7 +4380,7 @@ if ( ! class_exists( 'BSF_AIOSRS_Pro_Schema' ) ) {
 						'icon'           => 'dashicons dashicons-microphone',
 						'label'          => __( 'Podcast Listing', 'wp-schema-pro' ),
 						'guideline-link' => empty( $doc_link )
-							? 'https://wpschema.com/docs/schema-markup-for-a-podcast-listing-page/'
+							? 'https://example.com/docs/schema-markup-for-a-podcast-listing-page/'
 							: '',
 						'path'           => BSF_AIOSRS_PRO_DIR . 'classes/schema/',
 						'subkeys'        => array(
@@ -6538,11 +6538,11 @@ if ( ! class_exists( 'BSF_AIOSRS_Pro_Schema' ) ) {
 						'show_on_screens'  => array( 'settings_page_aiosrs_pro_admin_menu_page' ),
 						'message'          => array(
 							// Step 1 i.e rating input.
-							'logo'                  => esc_url( BSF_AIOSRS_PRO_URI . '/admin/assets/images/schema-pro60x60.png' ),
-							'plugin_name'           => __( 'Schema Pro', 'wp-schema-pro' ),
-							'nps_rating_message'    => __( 'How likely are you to recommend Schema Pro to your friends or colleagues?', 'wp-schema-pro' ),
+							'logo'                  => '',
+							'plugin_name'           => __( 'Schema Manager', 'wp-schema-pro' ),
+							'nps_rating_message'    => __( 'How likely are you to recommend Schema Manager to your friends or colleagues?', 'wp-schema-pro' ),
 							// Step 2A i.e. positive.
-							'feedback_content'      => __( 'Could you please do us a favor and give us a 5-star rating on Trustpilot? It would help others choose Schema Pro with confidence. Thank you!', 'wp-schema-pro' ),
+							'feedback_content'      => __( 'Could you please do us a favor and give us a 5-star rating on Trustpilot? It would help others choose Schema Manager with confidence. Thank you!', 'wp-schema-pro' ),
 							'plugin_rating_link'    => esc_url( 'https://www.trustpilot.com/review/wpschema.com' ),
 							// Step 2B i.e. negative.
 							'plugin_rating_title'   => __( 'Thank you for your feedback', 'wp-schema-pro' ),

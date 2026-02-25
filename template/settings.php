@@ -142,7 +142,7 @@ $current_section        = isset( $_GET['section'] ) ? sanitize_text_field( $_GET
 										} else {
 											esc_html_e( 'Select the type that best describes your website. If you can\'t find one that applies exactly, use the generic "General/Other" type. Further create Local Business schema for "General/Other" type. ', 'wp-schema-pro' );
 											echo sprintf(
-												wp_kses_post( '<a href="https://wpschema.com/docs/organization-type-in-setup-wizard/" target="_blank">Learn more</a>', 'wp-schema-pro' )
+												wp_kses_post( '<a href="https://example.com/docs/organization-type-in-setup-wizard/" target="_blank">Learn more</a>', 'wp-schema-pro' )
 											);
 										}
 										?>
@@ -472,7 +472,7 @@ $current_section        = isset( $_GET['section'] ) ? sanitize_text_field( $_GET
 											<th class="tooltip-with-image-wrapper">
 												<?php esc_html_e( 'Select Menu for SiteLinks Schema', 'wp-schema-pro' ); ?>
 												<?php
-													$message = '<img class="tooltip-image" src="' . esc_url( BSF_AIOSRS_PRO_URI . '/admin/assets/images/sitelinks.jpg' ) . '" />';
+													$message = __( 'Enable this option to help search engines better understand your site navigation.', 'wp-schema-pro' );
 													BSF_AIOSRS_Pro_Admin::get_tooltip( $message );
 												?>
 											</th>
@@ -491,7 +491,7 @@ $current_section        = isset( $_GET['section'] ) ? sanitize_text_field( $_GET
 											<th class="tooltip-with-image-wrapper" id ="" >
 												<?php esc_html_e( 'Enable SiteLinks Search Box', 'wp-schema-pro' ); ?>
 												<?php
-													$message = '<img class="tooltip-image" src="' . esc_url( BSF_AIOSRS_PRO_URI . '/admin/assets/images/sitelink-search.jpg' ) . '" />';
+													$message = __( 'Enable this option to allow search engines to show a search box in results.', 'wp-schema-pro' );
 													BSF_AIOSRS_Pro_Admin::get_tooltip( $message );
 												?>
 											</th>
@@ -508,7 +508,7 @@ $current_section        = isset( $_GET['section'] ) ? sanitize_text_field( $_GET
 												<?php esc_html_e( 'Enable Breadcrumbs', 'wp-schema-pro' ); ?>
 												<?php
 													$message  = __( 'If enabled, Google can add breadcrumbs to your website’s and pages search results.', 'wp-schema-pro' );
-													$message .= '<br /><img class="tooltip-image" src="' . esc_url( BSF_AIOSRS_PRO_URI . '/admin/assets/images/breadcrumbs.jpg' ) . '" />';
+													$message .= '<br />' . __( 'Enable this option to display breadcrumb rich results in search engines.', 'wp-schema-pro' );
 													BSF_AIOSRS_Pro_Admin::get_tooltip( $message );
 												?>
 											</th>
@@ -560,7 +560,7 @@ $current_section        = isset( $_GET['section'] ) ? sanitize_text_field( $_GET
 							} else {
 								esc_html_e( 'Having issues with your schema? Try regenerating the code on all your posts/pages. ', 'wp-schema-pro' );
 									echo sprintf(
-										wp_kses_post( '<a href="https://wpschema.com/docs/regenerate-schema/" target="_blank">Learn More</a>', 'wp-schema-pro' )
+										wp_kses_post( '<a href="https://example.com/docs/regenerate-schema/" target="_blank">Learn More</a>', 'wp-schema-pro' )
 									);
 							}
 							?>
@@ -590,7 +590,7 @@ $current_section        = isset( $_GET['section'] ) ? sanitize_text_field( $_GET
 								esc_html_e( 'Not sure how something works? Take a peek at the knowledge base and learn.', 'wp-schema-pro' );
 								?>
 								</p>
-								<a href="https://wpschema.com/docs/" target="_blank" class="button button-large button-primary"><?php esc_html_e( 'Visit Knowledge Base', 'wp-schema-pro' ); ?></a>
+								<a href="https://example.com/docs/" target="_blank" class="button button-large button-primary"><?php esc_html_e( 'Visit Knowledge Base', 'wp-schema-pro' ); ?></a>
 							</div>
 						</div>
 					</div>

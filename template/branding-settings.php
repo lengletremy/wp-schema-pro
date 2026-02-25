@@ -35,7 +35,7 @@ $setting_url = self::get_page_url( 'branding-settings' );
 						<?php
 						esc_html_e( 'White Label lets you change the identity (name, description, etc.) of this plugin on the WordPress Dashboard. You can rename the plugin and present it as your own. This is mostly used by agencies and developers who are building websites for clients. ', 'wp-schema-pro' );
 							echo sprintf(
-								wp_kses_post( '<a href="https://wpschema.com/docs/schema-pro-white-label/" target="_blank">Learn more</a>', 'wp-schema-pro' )
+								wp_kses_post( '<a href="https://example.com/docs/schema-pro-white-label/" target="_blank">Learn more</a>', 'wp-schema-pro' )
 							);
 							?>
 						</p>
@@ -45,11 +45,11 @@ $setting_url = self::get_page_url( 'branding-settings' );
 							<table class="form-table schema-branding">
 								<tr>
 									<th><?php esc_html_e( 'Plugin Name', 'wp-schema-pro' ); ?></th>
-									<td><input type="text" name="wp-schema-pro-branding-settings[sp_plugin_name]" placeholder="Schema Pro" value="<?php echo esc_attr( $sp_names ); ?>" class="regular-text sp_plugin_name" /></td>
+									<td><input type="text" name="wp-schema-pro-branding-settings[sp_plugin_name]" placeholder="Schema Manager" value="<?php echo esc_attr( $sp_names ); ?>" class="regular-text sp_plugin_name" /></td>
 								</tr>
 								<tr>
 									<th><?php esc_html_e( 'Plugin Short Name', 'wp-schema-pro' ); ?></th>
-									<td><input type="text" name="wp-schema-pro-branding-settings[sp_plugin_sname]" placeholder="Schema Pro" value="<?php echo esc_attr( $sp_snames ); ?>" class="regular-text sp_plugin_sname" /></td>
+									<td><input type="text" name="wp-schema-pro-branding-settings[sp_plugin_sname]" placeholder="Schema Manager" value="<?php echo esc_attr( $sp_snames ); ?>" class="regular-text sp_plugin_sname" /></td>
 								</tr>
 								<tr>
 									<th><?php esc_html_e( 'Plugin Description', 'wp-schema-pro' ); ?></th>
@@ -57,7 +57,7 @@ $setting_url = self::get_page_url( 'branding-settings' );
 								</tr>
 								<tr>
 									<th><?php esc_html_e( 'Author / Agency Name', 'wp-schema-pro' ); ?></th>
-									<td><input type="text" name="wp-schema-pro-branding-settings[sp_plugin_author_name]" placeholder="Brainstorm Force" value="<?php echo esc_attr( $sp_author_name ); ?>" class="regular-text sp_plugin_author_name" /></td>
+									<td><input type="text" name="wp-schema-pro-branding-settings[sp_plugin_author_name]" placeholder="LENGLET Rémy" value="<?php echo esc_attr( $sp_author_name ); ?>" class="regular-text sp_plugin_author_name" /></td>
 								</tr>
 								<tr>
 									<th><?php esc_html_e( 'Author / Agency URL', 'wp-schema-pro' ); ?></th>
@@ -104,7 +104,7 @@ $setting_url = self::get_page_url( 'branding-settings' );
 							<?php
 							esc_html_e( 'Having issues with your schema? Try regenerating the code on all your posts/pages. ', 'wp-schema-pro' );
 								echo sprintf(
-									wp_kses_post( '<a href="https://wpschema.com/docs/regenerate-schema/" target="_blank">Learn More</a>', 'wp-schema-pro' )
+									wp_kses_post( '<a href="https://example.com/docs/regenerate-schema/" target="_blank">Learn More</a>', 'wp-schema-pro' )
 								);
 								?>
 							</p>
@@ -132,7 +132,7 @@ $setting_url = self::get_page_url( 'branding-settings' );
 							esc_html_e( 'Not sure how something works? Take a peek at the knowledge base and learn.', 'wp-schema-pro' );
 							?>
 							</p>
-							<a href="https://wpschema.com/docs/" target="_blank" class="button button-large button-primary"><?php esc_html_e( 'Visit Knowledge Base', 'wp-schema-pro' ); ?></a>
+							<a href="https://example.com/docs/" target="_blank" class="button button-large button-primary"><?php esc_html_e( 'Visit Knowledge Base', 'wp-schema-pro' ); ?></a>
 						</div>
 					</div>
 				</div>
